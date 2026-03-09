@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             label1 = new Label();
             label2 = new Label();
             btCalcular = new Button();
@@ -43,103 +44,65 @@
             // 
             // label1
             // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI Emoji", 21.75F, FontStyle.Bold);
-            label1.Location = new Point(113, 44);
+            resources.ApplyResources(label1, "label1");
             label1.Name = "label1";
-            label1.Size = new Size(100, 38);
-            label1.TabIndex = 0;
-            label1.Text = "Altura";
             label1.Click += label1_Click;
             // 
             // label2
             // 
-            label2.AutoSize = true;
-            label2.Font = new Font("Segoe UI Emoji", 21.75F, FontStyle.Bold);
-            label2.Location = new Point(113, 102);
+            resources.ApplyResources(label2, "label2");
             label2.Name = "label2";
-            label2.Size = new Size(81, 38);
-            label2.TabIndex = 1;
-            label2.Text = "Peso";
             // 
             // btCalcular
             // 
-            btCalcular.Enabled = false;
-            btCalcular.Font = new Font("Segoe UI Emoji", 21.75F, FontStyle.Bold);
-            btCalcular.Location = new Point(93, 175);
+            resources.ApplyResources(btCalcular, "btCalcular");
             btCalcular.Name = "btCalcular";
-            btCalcular.Size = new Size(446, 58);
-            btCalcular.TabIndex = 2;
-            btCalcular.Text = "Calcular";
             btCalcular.UseVisualStyleBackColor = true;
             btCalcular.Click += btCalcular_Click;
             // 
             // lblImc
             // 
-            lblImc.AutoSize = true;
-            lblImc.Font = new Font("Segoe UI Emoji", 21.75F, FontStyle.Bold);
-            lblImc.Location = new Point(153, 285);
+            resources.ApplyResources(lblImc, "lblImc");
             lblImc.Name = "lblImc";
-            lblImc.Size = new Size(0, 38);
-            lblImc.TabIndex = 3;
             // 
             // lblClassif
             // 
-            lblClassif.AutoSize = true;
-            lblClassif.Font = new Font("Segoe UI Emoji", 21.75F, FontStyle.Bold);
-            lblClassif.Location = new Point(153, 352);
+            resources.ApplyResources(lblClassif, "lblClassif");
             lblClassif.Name = "lblClassif";
-            lblClassif.Size = new Size(0, 38);
-            lblClassif.TabIndex = 4;
             lblClassif.Click += lblClassif_Click;
             // 
             // numAltura
             // 
+            resources.ApplyResources(numAltura, "numAltura");
             numAltura.DecimalPlaces = 2;
-            numAltura.Font = new Font("Segoe UI Emoji", 21.75F, FontStyle.Bold);
-            numAltura.Location = new Point(278, 44);
             numAltura.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             numAltura.Name = "numAltura";
-            numAltura.Size = new Size(120, 46);
-            numAltura.TabIndex = 5;
             numAltura.ValueChanged += numAltura_ValueChanged;
             // 
             // numPeso
             // 
+            resources.ApplyResources(numPeso, "numPeso");
             numPeso.DecimalPlaces = 2;
-            numPeso.Font = new Font("Segoe UI Emoji", 21.75F, FontStyle.Bold);
-            numPeso.Location = new Point(278, 102);
             numPeso.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             numPeso.Name = "numPeso";
-            numPeso.Size = new Size(120, 46);
-            numPeso.TabIndex = 6;
             numPeso.ValueChanged += numericUpDown2_ValueChanged;
             // 
             // label3
             // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 20.25F);
-            label3.Location = new Point(404, 53);
+            resources.ApplyResources(label3, "label3");
             label3.Name = "label3";
-            label3.Size = new Size(40, 37);
-            label3.TabIndex = 7;
-            label3.Text = "m";
+            label3.Click += this.label3_Click;
             // 
             // label4
             // 
-            label4.AutoSize = true;
-            label4.Font = new Font("Segoe UI", 20.25F);
-            label4.Location = new Point(404, 111);
+            resources.ApplyResources(label4, "label4");
             label4.Name = "label4";
-            label4.Size = new Size(46, 37);
-            label4.TabIndex = 8;
-            label4.Text = "kg";
+            label4.Click += label4_Click;
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            resources.ApplyResources(this, "$this");
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
             Controls.Add(label4);
             Controls.Add(label3);
             Controls.Add(numPeso);
@@ -149,10 +112,7 @@
             Controls.Add(btCalcular);
             Controls.Add(label2);
             Controls.Add(label1);
-            FormBorderStyle = FormBorderStyle.FixedSingle;
-            MaximizeBox = false;
             Name = "Form1";
-            Text = "CalculadoraIMC";
             Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)numAltura).EndInit();
             ((System.ComponentModel.ISupportInitialize)numPeso).EndInit();
